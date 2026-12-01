@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://xiaosang.cc/mobile-sensor-playground/">▶ 在线体验</a>
+  <a href="https://tools.xiaosang.cc/mobile-sensor-playground/">▶ 在线体验</a>
   ·
   <a href="https://holynova.github.io/mobile-sensor-playground/">GitHub Pages</a>
   ·
